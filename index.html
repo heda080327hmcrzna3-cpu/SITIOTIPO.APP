@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Historia de México — José Antonio Hernández Díaz</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="top">
+    <div class="top-bar">
+      <span>Submódulo 2 — Práctica HTML5</span>
+      <span>José Antonio Hernández Díaz</span>
+    </div>
+    <div class="masthead">
+      <h1 class="masthead-title">Historia de México</h1>
+      <p class="masthead-sub">Una mirada al pasado que forjó nuestra nación</p>
+    </div>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#que-es" class="nav-link">¿Qué es?</a></li>
+        <li><a href="#caracteristicas" class="nav-link">Épocas</a></li>
+        <li><a href="#ejemplos" class="nav-link">Personajes</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#opinion" class="nav-link">Opinión</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- SECCIÓN 1: INICIO -->
+    <section id="inicio" class="section hero-section">
+      <div class="hero-inner">
+        <div class="hero-headline">
+          <span class="kicker">— Cultura e Identidad Nacional —</span>
+          <h2>Más de 3,000 años<br/>de historia viva</h2>
+          <p class="lead">Desde las grandes civilizaciones prehispánicas hasta la México moderno, nuestro país guarda una de las historias más ricas y complejas del mundo entero.</p>
+          <a href="#que-es" class="btn-link">Leer más ↓</a>
+        </div>
+        <div class="hero-img-col">
+          <figure>
+            <img src="1.png" alt="Historia de México" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="fig-fallback">🏛️</div>
+            <figcaption>El Ángel de la Independencia, Ciudad de México</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="divider">✦ ✦ ✦</div>
+    </section>
+
+    <!-- SECCIÓN 2: ¿QUÉ ES? -->
+    <section id="que-es" class="section">
+      <div class="section-label">01 — ¿Qué es?</div>
+      <div class="editorial-cols">
+        <div class="col-main">
+          <h2 class="section-title">La Historia de México</h2>
+          <p>La <strong>Historia de México</strong> abarca el conjunto de hechos, procesos y transformaciones que han ocurrido en el territorio mexicano desde la llegada de los primeros pobladores hace más de 20,000 años, hasta nuestros días.</p>
+          <p>Es una historia de civilizaciones brillantes como la <em>azteca</em>, la <em>maya</em> y la <em>olmeca</em>, que construyeron imperios, pirámides y sistemas de escritura mucho antes de la llegada de los europeos.</p>
+          <p>También es la historia de una nación que luchó por su independencia, se reinventó a través de revoluciones y construyó una identidad única mezcla de lo indígena y lo europeo.</p>
+        </div>
+        <div class="col-side">
+          <figure class="side-fig">
+            <img src="2.png" alt="Civilización mexicana" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="fig-fallback sm">🗿</div>
+            <figcaption>Pirámide del Sol, Teotihuacán</figcaption>
+          </figure>
+          <div class="pull-quote">
+            <p>"Un pueblo sin historia es como un árbol sin raíces."</p>
+          </div>
+        </div>
+      </div>
+      <div class="divider">— ◆ —</div>
+    </section>
+
+    <!-- SECCIÓN 3: ÉPOCAS / CARACTERÍSTICAS -->
+    <section id="caracteristicas" class="section">
+      <div class="section-label">02 — Épocas Históricas</div>
+      <h2 class="section-title centered">Las Grandes Épocas de México</h2>
+      <div class="epochs">
+
+        <article class="epoch-card">
+          <div class="epoch-num">I</div>
+          <img src="Captu.png" alt="Prehispánico" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ep">🏺</div>
+          <h3>Período Prehispánico</h3>
+          <p class="epoch-date">~20,000 a.C. — 1521 d.C.</p>
+          <p>Florecieron grandes civilizaciones: olmecas, mayas, toltecas y mexicas. Construyeron ciudades, pirámides, calendarios y sistemas de escritura avanzados.</p>
+        </article>
+
+        <article class="epoch-card">
+          <div class="epoch-num">II</div>
+          <img src="img/colonia.jpg" alt="Colonia" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ep">⛪</div>
+          <h3>La Colonia</h3>
+          <p class="epoch-date">1521 — 1810</p>
+          <p>Tres siglos de dominio español transformaron la cultura, la religión y la sociedad mexicana. Nació el mestizaje y se fundaron ciudades coloniales que hoy son patrimonio mundial.</p>
+        </article>
+
+        <article class="epoch-card">
+          <div class="epoch-num">III</div>
+          <img src="img/independencia.jpg" alt="Independencia" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ep">🔔</div>
+          <h3>Independencia</h3>
+          <p class="epoch-date">1810 — 1821</p>
+          <p>El Grito de Dolores de Miguel Hidalgo en 1810 inició la lucha por la libertad. Once años después, México se proclamó nación independiente el 27 de septiembre de 1821.</p>
+        </article>
+
+        <article class="epoch-card">
+          <div class="epoch-num">IV</div>
+          <img src="img/reforma.jpg" alt="Reforma" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ep">📜</div>
+          <h3>La Reforma</h3>
+          <p class="epoch-date">1857 — 1876</p>
+          <p>Benito Juárez encabezó un movimiento que separó la Iglesia del Estado y modernizó las leyes del país con la Constitución de 1857 y las Leyes de Reforma.</p>
+        </article>
+
+        <article class="epoch-card">
+          <div class="epoch-num">V</div>
+          <img src="img/revolucion.jpg" alt="Revolución" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ep">🌵</div>
+          <h3>La Revolución</h3>
+          <p class="epoch-date">1910 — 1920</p>
+          <p>Francisco I. Madero, Emiliano Zapata y Pancho Villa lideraron el movimiento armado que derrocó a Porfirio Díaz y sentó las bases del México moderno.</p>
+        </article>
+
+        <article class="epoch-card">
+          <div class="epoch-num">VI</div>
+          <img src="img/moderno.jpg" alt="México Moderno" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ep">🏙️</div>
+          <h3>México Moderno</h3>
+          <p class="epoch-date">1920 — Presente</p>
+          <p>Del milagro económico de los 50s a los movimientos sociales del 68, México construyó su identidad como nación democrática con una cultura reconocida mundialmente.</p>
+        </article>
+
+      </div>
+      <div class="divider">— ◆ —</div>
+    </section>
+
+    <!-- SECCIÓN 4: PERSONAJES -->
+    <section id="ejemplos" class="section">
+      <div class="section-label">03 — Personajes</div>
+      <h2 class="section-title">Figuras que Forjaron México</h2>
+      <div class="personas">
+
+        <article class="persona">
+          <img src="3 (1).png" alt="Miguel Hidalgo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ps">👨‍🦳</div>
+          <div class="persona-info">
+            <span class="persona-era">Independencia</span>
+            <h3>Miguel Hidalgo</h3>
+            <p>Sacerdote criollo considerado el "Padre de la Patria". Su Grito de Dolores el 16 de septiembre de 1810 marcó el inicio de la lucha por la independencia de México.</p>
+          </div>
+        </article>
+
+        <article class="persona">
+          <img src="3 (2).png" alt="Benito Juárez" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ps">🎩</div>
+          <div class="persona-info">
+            <span class="persona-era">La Reforma</span>
+            <h3>Benito Juárez</h3>
+            <p>Primer presidente indígena de México. Defendió la soberanía nacional frente a la intervención francesa y promulgó las Leyes de Reforma que separaron iglesia y Estado.</p>
+          </div>
+        </article>
+
+        <article class="persona">
+          <img src="3 (3).png" alt="Emiliano Zapata" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ps">🌽</div>
+          <div class="persona-info">
+            <span class="persona-era">Revolución</span>
+            <h3>Emiliano Zapata</h3>
+            <p>Líder agrarista del sur de México. Su lema "Tierra y Libertad" representó la lucha de los campesinos por la justicia y la reforma agraria durante la Revolución Mexicana.</p>
+          </div>
+        </article>
+
+        <article class="persona">
+          <img src="3 (4).png" alt="Frida Kahlo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback ps">🌺</div>
+          <div class="persona-info">
+            <span class="persona-era">Siglo XX</span>
+            <h3>Frida Kahlo</h3>
+            <p>Pintora mexicana reconocida mundialmente. Su obra refleja el dolor, la identidad y la cultura mexicana. Es uno de los íconos más representativos de México en el mundo.</p>
+          </div>
+        </article>
+
+      </div>
+      <div class="divider">— ◆ —</div>
+    </section>
+
+    <!-- SECCIÓN 5: GALERÍA -->
+    <section id="galeria" class="section">
+      <div class="section-label">04 — Galería</div>
+      <h2 class="section-title centered">Imágenes de Nuestra Historia</h2>
+      <div class="gallery">
+        <figure class="gal-item large">
+          <img src="3 (4).png" alt="Teotihuacán" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback gal">🏛️</div>
+          <figcaption>Teotihuacán, Estado de México</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="3 (5).png" alt="Chichen Itzá" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback gal">🔺</div>
+          <figcaption>Chichén Itzá, Yucatán</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="3 (6).png" alt="Monte Albán" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback gal">🗻</div>
+          <figcaption>Monte Albán, Oaxaca</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="3 (7).png" alt="Catedral CDMX" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback gal">⛪</div>
+          <figcaption>Catedral Metropolitana, CDMX</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="3 (8).png" alt="Palacio de Bellas Artes" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback gal">🎭</div>
+          <figcaption>Palacio de Bellas Artes</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="3 (9).png" alt="Murales Rivera" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="fig-fallback gal">🎨</div>
+          <figcaption>Murales de Diego Rivera</figcaption>
+        </figure>
+      </div>
+      <div class="divider">— ◆ —</div>
+    </section>
+
+    <!-- SECCIÓN 6: OPINIÓN -->
+    <section id="opinion" class="section">
+      <div class="section-label">05 — Opinión</div>
+      <div class="opinion-layout">
+        <div class="opinion-left">
+          <h2 class="section-title">Opinión</h2>
+          <p class="lead-opinion">La historia de México no es solo un conjunto de fechas y batallas: es la historia de un pueblo que ha resistido, luchado y sobrevivido una y otra vez.</p>
+          <p>Estudiar la Historia de México me hace entender por qué somos como somos. Nuestra cultura, nuestras tradiciones, nuestra forma de ver el mundo tienen raíces profundas que se remontan miles de años atrás.</p>
+          <p>Lo que más me impresiona es la capacidad de reinvención del pueblo mexicano. De las cenizas de la Conquista nació el mestizaje. De la opresión colonial nació la Independencia. De la dictadura nació la Revolución.</p>
+          <p>Creo que conocer nuestra historia es un deber de cada mexicano, no para vivir en el pasado, sino para entender el presente y construir un mejor futuro.</p>
+          <p class="firma">— José Antonio Hernández Díaz</p>
+        </div>
+      
+            
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-title">Historia de México</p>
+      <p>Práctica HTML5 &nbsp;|&nbsp; Submódulo 2</p>
+      <p>Realizado por <strong>José Antonio Hernández Díaz</strong></p>
+      <a href="#top" class="back-top">↑ Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
